@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Website</title>
+
+    <link rel="stylesheet" href="gallerydesign.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>♡ GALLERY ♡</h1>
+		<p>“As long as there are memories, yesterday remains.” -Billy Joel</p>
+    </header>
+
+    <nav>
+        <a href="index.html">HOME</a>
+		
+		<a href="gallery.html">GALLERY</a>
+		
+		<a href="ABOUT Me.html">ABOUT</a>
+		
+		<a href="Narciso_perosnal_information_table.html">CONTACT</a>
+    </nav>
+
+    <main>
+
+        <!-- DROPDOWN --!>
+
+        <div class="category-container">
+
+            <label for="gallerySelect">SELECT CATEGORY:</label>
+
+            <select id="gallerySelect">
+                <option value="pictures">Pictures</option>
+                <option value="videos">Videos</option>
+            </select>
+
+        </div>
+
+
+        <!-- GALLERY VIEWER --!>
+
+        <div class="gallery-window">
+
+            <div class="gallery-slider" id="gallerySlider">
+
+                <!-- PICTURES --!>
+
+                <section class="gallery-page">
+
+                    <h2>♡ Pictures ♡</h2>
+
+                    <div class="gallery">
+
+                        <div class="gallery-item">
+                            <img src="Images/Gallery/blessy1.jpg" alt="Photo 1">
+                        </div>
+
+                        <div class="gallery-item">
+                            <img src="Images/Gallery/blessy2.jpg" alt="Photo 2">
+                        </div>
+
+                        <div class="gallery-item">
+                            <img src="Images/Gallery/blessy3.jpg" alt="Photo 3">
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- VIDEOS --!>
+
+                <section class="gallery-page">
+
+                    <h2>♡ Videos ♡</h2>
+
+                    <div class="gallery">
+
+                        <div class="gallery-item">
+                            <video controls>
+                                <source src="Images/Gallery/ramasita.mp4" type="video/mp4">
+                            </video>
+							<p>Rama at Sita Trailer</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <video controls>
+                                <source src="Images/Gallery/memories.mp4" type="video/mp4">
+                            </video>
+							<p>Memories</p>
+                        </div>
+						
+						<div class="gallery-item">
+                            <video controls>
+                                <source src="Images/Gallery/wisdom.mp4" type="video/mp4">
+                            </video>
+							<p>9-Wisdom</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>♡ ♡ ♡ ♡ ♡ ♡ ♡ ♡</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT --!>
+
+    <script>
+
+        const selector = document.getElementById("gallerySelect");
+        const slider = document.getElementById("gallerySlider");
+
+        selector.addEventListener("change", function() {
+
+            if (this.value === "pictures") {
+
+                slider.style.transform = "translateX(0%)";
+
+            }
+
+            else if (this.value === "videos") {
+
+                slider.style.transform = "translateX(-50%)";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
