@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Transformation and Animation Demo</title>
+<style>
+/* Navigation Bar */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background-color:pink;
+}
+nav{
+background-color:lightblue;
+padding:15px;
+}
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+nav ul li{
+margin-right:20px;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+nav ul li a:hover{
+color:lightblue;
+}
+/* Transformation Example */
+.transform-box{
+width:400px;
+height:300px;
+color:yellow;
+background-image: url("Images/blessy.jpg");
+background-size: cover;
+background-position: center;
+
+text-align:center;
+line-height:150px;
+margin:40px auto;
+transition:1s;
+}
+.transform-box:hover{
+transform: rotate(15deg) scale(1.2) translateY(-10px);
+}
+/* Animation Example */
+.animation-box{
+width:300px;
+height:300px;
+background-image: url("Images/panda.png");
+background-size: cover;
+background-position: center;
+position:relative;
+animation: moveBox 4s infinite;
+margin:50px;
+}
+@keyframes moveBox{
+0%{
+left:0;
+}
+50%{
+left:300px;
+}
+100%{
+left:0;
+}
+}
+
+/* DROPDOWN */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: -15px;
+
+    min-width: 150px;
+
+    background: #FFF0F5;
+    border: 2px solid #FFC0D9;
+    border-radius: 12px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px 15px;
+}
+
+.dropdown-content a:hover {
+    background: #FFC0D9;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+</style>
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav>
+<ul>
+        <li><a href="PersonalWebsite.html">Home</a></li>
+        <li><a href="ABOUT Me.html">About</a></li>
+        <li class="dropdown">
+            <a href="gallery.html">Gallery</a>
+            <div class="dropdown-content">
+				<a href="gallery.html">Pictures</a>
+				<a href="gallery.html">Videos</a>
+				</div>
+        </li>
+        <li><a href="Narciso_perosnal_information_table.html">Contact</a></li>
+    </ul>
+</nav>
+<h1 style="text-align:center;">CSS Transformations and
+Animations</h1>
+<!-- Transformation Section -->
+<div class="transform-box">
+</div>
+<!-- Animation Section -->
+<div class="animation-box">
+</div>
+</body>
+</html> 
